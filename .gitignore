@@ -2,7 +2,9 @@ __pycache__/
 *.egg-info/
 .venv/
 data/*.jsonl
-runs/*
+runs/**
+!runs/
+!runs/*/
 !runs/.gitkeep
 !runs/*/metrics_*.json
 wandb/
