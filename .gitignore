@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+.venv/
+data/*.jsonl
+runs/*
+!runs/.gitkeep
+!runs/*/metrics_*.json
+wandb/
+.ipynb_checkpoints/
